@@ -17,10 +17,12 @@
 ### 2026
 | Jogo | Apresentação | Repositório | Vídeo | Equipe |
 | ---- | ------------ | ----------- | ----- | ------ | 
-| Cats Bond | 10/12/2026 | [github](https://github.com/jvsziinn/Cats-Bond) | demo | - [Kauan](https://github.com/kkauankauan19x)<br>- [João Gabriel](https://github.com/jvsziinn)<br>- [M. Luyza](https://github.com/mari1aluyza) | 
-| PacMan     | 10/12/2026 | [github](https://github.com/infoweb-logica/2026-pygame-pacman) | [demo](https://github.com/infoweb-logica/2026-pygame-pacman/blob/main/demo.mp4) | - [Allaphy](https://github.com/allaphyricardo)<br>- [Jennyfer](https://github.com/Jenypr) |
-| Nebolous   | 10/12/2026 | [github](https://github.com/NoxHG/JapanGame)                   | demo | - [Japão](https://github.com/NoxHG/) |
-| together   | 10/12/2026 | [github](https://github.com/infoweb-logica/info-together)      | demo | - [Daniel A R](https://github.com/Daniel-rodrigues-coder)<br>- [David](https://github.com/DavidArmando00)<br>- [Eulla](https://github.com/EullaOliveira) |
+| Anime Fighting Arena | 15/12/206  | demo  | [github](https://github.com/Mazvedo/Anime-Fighting-Arena/)| - Arthur<br>- Davi<br>- Renan |
+| Cats Bond            | 10/12/2026 | [github](https://github.com/jvsziinn/Cats-Bond) | demo | - [Kauan](https://github.com/kkauankauan19x)<br>- [João Gabriel](https://github.com/jvsziinn)<br>- [M. Luyza](https://github.com/mari1aluyza) | 
+| Nebolous             | 10/12/2026 | [github](https://github.com/NoxHG/JapanGame)                   | demo | - [Japão](https://github.com/NoxHG/) |
+| PacMan               | 10/12/2026 | [github](https://github.com/infoweb-logica/2026-pygame-pacman) | [demo](https://github.com/infoweb-logica/2026-pygame-pacman/blob/main/demo.mp4) | - [Allaphy](https://github.com/allaphyricardo)<br>- [Jennyfer](https://github.com/Jenypr) |
+| together             | 10/12/2026 | [github](https://github.com/infoweb-logica/info-together)      | demo | - [Daniel A R](https://github.com/Daniel-rodrigues-coder)<br>- [David](https://github.com/DavidArmando00)<br>- [Eulla](https://github.com/EullaOliveira) |
+
 
 
 
