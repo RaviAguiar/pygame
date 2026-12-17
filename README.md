@@ -19,6 +19,7 @@
 | ---- | ------------- | ----------- | ----- | ------ | 
 | Anime Fighting Arena | 15/12/2026  | [github](https://github.com/Mazvedo/Anime-Fighting-Arena/)     | demo | - Arthur<br>- [Davi](https://github.com/Mazvedo/)<br>- Renan |
 | azoth                | 17/12/2026  | [github](https://github.com/RaviAguiar/Projetos-Godot)         | demo | - [Dani](https://github.com/danisferreiraa)<br>- [Ravi](https://github.com/RaviAguiar) | 
+| bat hunter           | 17/12/2026  | [github](https://github.com/Lores034/jogo-BAT-HUNTER)          | demo | - [Lorena](https://github.com/Lores034)<br>- [Sarah](https://github.com/hilflerty) |
 | Cats Bond            | 10/12/2026  | [github](https://github.com/jvsziinn/Cats-Bond)                | demo | - [Kauan](https://github.com/kkauankauan19x)<br>- [João Gabriel](https://github.com/jvsziinn)<br>- [M. Luyza](https://github.com/mari1aluyza) | 
 | Firo                 | 15/12/2026  | [github](https://github.com/iancnat/jogoemdupla_firo)          | demo | - [Ian](https://github.com/iancnat/)<br>- Enzo |
 | matlab               | 15/12/2026  | [github](https://github.com/gabrielbezerra09/matlab)           | [demo](https://github.com/Mazvedo/Anime-Fighting-Arena/blob/main/Demo.afa.mp4)  | - Allan<br>- [Gabriel Bezerra](https://github.com/gabrielbezerra09/) |
