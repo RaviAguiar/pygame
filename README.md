@@ -17,15 +17,15 @@
 ### 2026
 | Jogo | Apresentação  | Repositório | Vídeo | Equipe |
 | ---- | ------------- | ----------- | ----- | ------ | 
-| Anime Fighting Arena | 15/12/2026  | [github](https://github.com/Mazvedo/Anime-Fighting-Arena/)     | demo | - Arthur<br>- [Davi](https://github.com/Mazvedo/)<br>- Renan |
+| Anime Fighting Arena | 15/12/2026  | [github](https://github.com/Mazvedo/Anime-Fighting-Arena/)     | demo | - [Arthur](https://github.com/Arthur74593)<br>- [Davi](https://github.com/Mazvedo/)<br>- [Renan](https://github.com/MrRBAzevedo) |
 | azoth                | 17/12/2026  | [github](https://github.com/RaviAguiar/Projetos-Godot)         | demo | - [Dani](https://github.com/danisferreiraa)<br>- [Ravi](https://github.com/RaviAguiar) | 
 | bat hunter           | 17/12/2026  | [github](https://github.com/Lores034/jogo-BAT-HUNTER)          | demo | - [Lorena](https://github.com/Lores034)<br>- [Sarah](https://github.com/hilflerty) |
 | Cats Bond            | 10/12/2026  | [github](https://github.com/jvsziinn/Cats-Bond)                | demo | - [Kauan](https://github.com/kkauankauan19x)<br>- [João Gabriel](https://github.com/jvsziinn)<br>- [M. Luyza](https://github.com/mari1aluyza) | 
-| Firo                 | 15/12/2026  | [github](https://github.com/iancnat/jogoemdupla_firo)          | demo | - [Ian](https://github.com/iancnat/)<br>- Enzo |
-| matlab               | 15/12/2026  | [github](https://github.com/gabrielbezerra09/matlab)           | [demo](https://github.com/Mazvedo/Anime-Fighting-Arena/blob/main/Demo.afa.mp4)  | - Allan<br>- [Gabriel Bezerra](https://github.com/gabrielbezerra09/) |
+| Firo                 | 15/12/2026  | [github](https://github.com/iancnat/jogoemdupla_firo)          | demo | - [Ian](https://github.com/iancnat/)<br>- [Enzo](https://github.com/enzovasconcelos-byte) |
+| matlab               | 15/12/2026  | [github](https://github.com/gabrielbezerra09/matlab)           | [demo](https://github.com/Mazvedo/Anime-Fighting-Arena/blob/main/Demo.afa.mp4)  | - [Allan](https://github.com/allanguilhermec)<br>- [Gabriel Bezerra](https://github.com/gabrielbezerra09/) |
 | Nebolous             | 10/12/2026  | [github](https://github.com/NoxHG/JapanGame)                   | demo | - [Japão](https://github.com/NoxHG/) |
 | PacMan               | 10/12/2026  | [github](https://github.com/infoweb-logica/2026-pygame-pacman) | [demo](https://github.com/infoweb-logica/2026-pygame-pacman/blob/main/demo.mp4) | - [Allaphy](https://github.com/allaphyricardo)<br>- [Jennyfer](https://github.com/Jenypr) |
-| Pink Girl            | 15/12/2026  | [github](https://github.com/infoweb-logica/PinkGirl-BlueBoy)   | demo | - Ana Cecília<br>- Giovanna |
+| Pink Girl            | 15/12/2026  | [github](https://github.com/infoweb-logica/PinkGirl-BlueBoy)   | demo | - [Ana Cecília](https://github.com/anaribeiro2-r)<br>- [Giovanna](https://github.com/giovannaprograma) |
 | together             | 10/12/2026  | [github](https://github.com/infoweb-logica/info-together)      | demo | - [Daniel A R](https://github.com/Daniel-rodrigues-coder)<br>- [David](https://github.com/DavidArmando00)<br>- [Eulla](https://github.com/EullaOliveira) |
 
 
